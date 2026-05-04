@@ -33,6 +33,8 @@ function App() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           <ElectionMonitor stateId="assam" title="Assam Assembly" />
           <ElectionMonitor stateId="west-bengal" title="West Bengal Assembly" />
+          <ElectionMonitor stateId="kerala" title="Kerala Assembly" />
+          <ElectionMonitor stateId="tamil-nadu" title="Tamil Nadu Assembly" />
         </div>
 
       </main>
